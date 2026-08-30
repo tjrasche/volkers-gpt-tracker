@@ -1,3 +1,92 @@
 <resources>
     <string name="app_name">Volkers GPS Tracker</string>
+
+    <string name="tracking_channel_name">GPS tracking</string>
+    <string name="tracking_channel_desc">Notifications shown while GPS tracking is active.</string>
+    <string name="tracking_notif_title">Tracking GPS</string>
+    <string name="tracking_notif_text">Sampling every %1$s</string>
+
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+
+    <string name="status_stopped">Stopped</string>
+    <string name="status_tracking">Tracking — %1$d points</string>
+
+    <string name="interval_label">Sampling interval</string>
+    <string name="interval_preset_1m">1 min</string>
+    <string name="interval_preset_5m">5 min</string>
+    <string name="interval_preset_15m">15 min</string>
+    <string name="interval_custom_label">Custom</string>
+    <string name="unit_label">Unit</string>
+    <string name="unit_seconds">Seconds</string>
+    <string name="unit_minutes">Minutes</string>
+    <string name="unit_hours">Hours</string>
+
+    <string name="permission_fine_required">Location permission required.</string>
+    <string name="permission_fine_grant">Grant location</string>
+    <string name="permission_background_required">Background location required for tracking with the screen off.</string>
+    <string name="permission_background_grant">Allow all the time…</string>
+    <string name="permission_notifications_required">Notifications permission required to run in the background.</string>
+    <string name="permission_notifications_grant">Grant notifications</string>
+
+    <string name="export_gpx">Export GPX…</string>
+    <string name="export_title">Export GPX</string>
+    <string name="export_from">From</string>
+    <string name="export_to">To</string>
+    <string name="export_button">Export</string>
+    <string name="export_back">Back</string>
+    <string name="export_since_last_start">Since last start</string>
+    <string name="export_success">Exported %1$d points</string>
+    <string name="export_empty">No points in this range</string>
+    <string name="export_failed">Export failed: %1$s</string>
+    <string name="pick_date">Pick date</string>
+    <string name="pick_time">Pick time</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="tab_tracker">Tracker</string>
+    <string name="tab_gps_details">GPS-Details</string>
+
+    <string name="position_title">Current position</string>
+    <string name="position_live">LIVE</string>
+    <string name="position_latitude">Latitude</string>
+    <string name="position_longitude">Longitude</string>
+    <string name="position_altitude">Altitude</string>
+    <string name="position_accuracy">Accuracy</string>
+    <string name="position_waiting">Waiting for first fix…</string>
+    <string name="position_no_permission">Grant location permission to see your current position.</string>
+
+    <string name="gps_details_title">Live satellites</string>
+    <string name="gps_details_visible">Visible</string>
+    <string name="gps_details_in_fix">In fix</string>
+    <string name="gps_details_best">Best</string>
+    <string name="gps_details_mean">Mean</string>
+    <string name="gps_details_cn0_unit">dB-Hz</string>
+    <string name="gps_details_searching">Searching for satellites… make sure you have a view of the sky.</string>
+    <string name="gps_details_sky_view">Sky view</string>
+    <string name="gps_details_sky_compass_n">N</string>
+    <string name="gps_details_sky_compass_e">E</string>
+    <string name="gps_details_sky_compass_s">S</string>
+    <string name="gps_details_sky_compass_w">W</string>
+    <string name="gps_details_legend">Legend</string>
+    <string name="gps_details_count_in_fix">%1$d / %2$d in fix</string>
+    <string name="gps_details_elev">Elev %1$d°</string>
+    <string name="gps_details_az">Az %1$d°</string>
+    <string name="gps_details_pill_fix">FIX</string>
+    <string name="gps_details_pill_eph">EPH</string>
+    <string name="gps_details_pill_alm">ALM</string>
+
+    <string name="gps_details_filter">Filter constellations</string>
+    <string name="gps_details_detail_constellation">Constellation</string>
+    <string name="gps_details_detail_svid">SVID</string>
+    <string name="gps_details_detail_cn0">Signal (Cn0)</string>
+    <string name="gps_details_detail_elevation">Elevation</string>
+    <string name="gps_details_detail_azimuth">Azimuth</string>
+    <string name="gps_details_detail_used_in_fix">Used in fix</string>
+    <string name="gps_details_detail_ephemeris">Ephemeris</string>
+    <string name="gps_details_detail_almanac">Almanac</string>
+    <string name="gps_details_detail_frequency">Carrier frequency</string>
+    <string name="gps_details_yes">Yes</string>
+    <string name="gps_details_no">No</string>
+    <string name="gps_details_dash">—</string>
 </resources>
